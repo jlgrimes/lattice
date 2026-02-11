@@ -5,9 +5,11 @@
   "scripts": {
     "analysis:tokens": "bun run analysis/tokenize.ts",
     "analysis:ceiling": "bun run analysis/ceiling.ts",
-    "analysis:math": "bun run analysis/math-proof.ts"
+    "analysis:math": "bun run analysis/math-proof.ts",
+    "benchmark": "bun run analysis/benchmark.ts"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "^0.74.0",
     "gpt-tokenizer": "^3.4.0"
   }
 }
