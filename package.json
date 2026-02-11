@@ -1,20 +1,13 @@
 {
-  "name": "lattice-lang",
-  "version": "0.1.0",
-  "description": "Hyper-efficient AI-to-AI communication language",
-  "type": "module",
-  "main": "src/index.ts",
-  "types": "src/index.ts",
+  "name": "lattice-protocol",
+  "version": "0.2.0",
+  "description": "Hyperefficient AI-to-AI communication protocol",
   "scripts": {
-    "test": "bun test",
-    "build": "bun build src/index.ts --outdir dist --target node",
-    "check": "tsc --noEmit"
-  },
-  "dependencies": {
-    "zod": "^3.24.0"
+    "analysis:tokens": "bun run analysis/tokenize.ts",
+    "analysis:ceiling": "bun run analysis/ceiling.ts",
+    "analysis:math": "bun run analysis/math-proof.ts"
   },
   "devDependencies": {
-    "@types/bun": "latest",
-    "typescript": "^5.7.0"
+    "gpt-tokenizer": "^3.4.0"
   }
 }
